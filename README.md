@@ -1,4 +1,4 @@
-# Hello, i am gomezgani_shaba
+# Hello, i am gomezgani shaba
 
 ### Welcome to my Portfolio
 # https://gomezganishaba.me
